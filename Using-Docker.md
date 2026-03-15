@@ -32,7 +32,7 @@ services:
 
 ## Option B: Using a Configuration File
 
-If you have already configured the tool locally, you can simply reuse your `config.yml` file.
+If you have already configured the tool locally, you can simply reuse your `config.yml` file. (See [[Configuration#example-configyml|Example config.yml]] for a template).
 Place your `config.yml` file inside the `./data` folder and mount it into the container. `echarge-report` will automatically read it. You only need to define the CRON variables in your `docker-compose.yml`:
 
 ```yaml
