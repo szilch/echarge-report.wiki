@@ -4,6 +4,6 @@ Welcome to the User Documentation for `echarge-report`. This section covers ever
 
 ## Contents
 
-- [[How to install]]
-- [[How to configure]]
+- [[Installation]]
+- [[Configuration]]
 - [[How to use docker-compose]]
