@@ -91,18 +91,20 @@ Update `pkg/wallbox/factory.go` to include the new type.
 ## Step 4: Update Documentation
 
 ### Configuration Wiki
+
 Add the new parameters to the `Configuration` page in the wiki.
 
 ```markdown
 ## OpenWB Settings (Nested under `wallbox.openwb`)
 
-| Parameter / Key | Requirement | Description |
-| --- | --- | --- |
+| Parameter / Key         | Requirement  | Description                |
+| ----------------------- | ------------ | -------------------------- |
 | `wallbox.openwb.apiUrl` | **Required** | The URL to your OpenWB API |
 ```
 
 ### Example `config.yml`
-Add the new section to the [[Configuration#example-configyml|Example config.yml]] in `Configuration.md`.
+
+Add the new section to the [config.yml](Configuration.md#example-configyml).
 
 ```yaml
 wallbox:
@@ -111,4 +113,5 @@ wallbox:
 ```
 
 ## Step 5: (Optional) Add Tests
+
 Create `openwb_adapter_test.go` to verify your implementation using mocks or recorded API responses.
