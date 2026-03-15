@@ -112,6 +112,6 @@ wallbox:
     apiUrl: "http://192.168.1.100"
 ```
 
-## Step 5: (Optional) Add Tests
+## Step 5: Add Tests
 
 Create `openwb_adapter_test.go` to verify your implementation using mocks or recorded API responses.
