@@ -22,7 +22,7 @@ make build   # binary is placed in bin/
 
 ## Extending the Tool
 
-- [[How to add a new wallbox adapter]]
+- [[Add wallbox adapter]]
 - [[How to add a new output format]]
 - [[How to add a new smarthome provider]]
 
