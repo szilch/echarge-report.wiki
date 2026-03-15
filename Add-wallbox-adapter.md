@@ -102,7 +102,7 @@ Add the new parameters to the `Configuration` page in the wiki.
 ```
 
 ### Example `config.yml`
-Add the new section to the example configuration in `Configuration.md`.
+Add the new section to the [[Configuration#example-configyml|Example config.yml]] in `Configuration.md`.
 
 ```yaml
 wallbox:
