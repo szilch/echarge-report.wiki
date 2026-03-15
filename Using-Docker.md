@@ -1,6 +1,6 @@
 # Using Docker
 
-You can run `echarge-report` periodically as a cron job inside a lightweight Docker container. There are two ways to configure the container: using environment variables in the `docker-compose.yml` file, or by providing your existing [config.yml](Configuration.md#example-configyml) file via a volume mount.
+You can run `echarge-report` periodically as a cron job inside a lightweight Docker container. There are two ways to configure the container: using environment variables in the `docker-compose.yml` file, or by providing your existing [config.yml](Configuration#example-configyml) file via a volume mount.
 
 ## Option A: Using Environment Variables (Recommended for pure Docker)
 
@@ -32,8 +32,8 @@ services:
 
 ## Option B: Using a Configuration File
 
-If you have already configured the tool locally, you can simply reuse your [config.yml](Configuration.md#example-configyml) file.
-Place your [config.yml](Configuration.md#example-configyml) file inside the `./data` folder and mount it into the container. `echarge-report` will automatically read it. You only need to define the CRON variables in your `docker-compose.yml`:
+If you have already configured the tool locally, you can simply reuse your [config.yml](Configuration#example-configyml) file.
+Place your [config.yml](Configuration#example-configyml) file inside the `./data` folder and mount it into the container. `echarge-report` will automatically read it. You only need to define the CRON variables in your `docker-compose.yml`:
 
 ```yaml
 version: "3.8"
