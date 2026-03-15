@@ -1,3 +1,4 @@
+<img src="https://github.com/szilch/echarge-report/blob/main/logo.png" alt="Logo" width="128"/>
 # Welcome to the echarge-report Wiki
 
 `echarge-report` is a CLI tool for interacting with **wallbox charging stations** — fetch real-time status and generate charging reports (terminal or PDF).
