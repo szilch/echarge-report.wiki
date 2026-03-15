@@ -1,4 +1,4 @@
-# How to use docker-compose
+# Using Docker
 
 You can run `echarge-report` periodically as a cron job inside a lightweight Docker container. There are two ways to configure the container: using environment variables in the `docker-compose.yml` file, or by providing your existing `config.yml` file via a volume mount.
 

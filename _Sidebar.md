@@ -1,9 +1,9 @@
 ### [[User Documentation]]
-- [[How to install]]
-- [[How to configure]]
-- [[How to use docker-compose]]
+- [[Installation]]
+- [[Configuration]]
+- [[Using Docker]]
 
 ### [[Developer Documentation]]
-- [[How to add a new wallbox adapter]]
+- [[Add wallbox adapter]]
 - [[How to add a new output format]]
 - [[How to add a new smarthome provider]]

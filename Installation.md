@@ -1,4 +1,4 @@
-# How to install
+# Installation
 
 `echarge-report` can be installed as a pre-compiled binary or run via Docker.
 
@@ -18,4 +18,4 @@ Docker images are available via the [GitHub Container Registry](https://github.c
 docker pull ghcr.io/szilch/echarge-report:latest
 ```
 
-For a full setup using Docker Compose, see [[How to use docker-compose]].
+For a full setup using Docker Compose, see [[Using Docker]].
