@@ -35,7 +35,7 @@ All configuration keys can also be set via environment variables. The mapping fo
 | ----------------------------------------- | ----------- | ------------------------------------------------------------ |
 | `smarthome.homeassistant.api`             | Optional    | Home Assistant URL (e.g., `http://homeassistant.local:8123`) |
 | `smarthome.homeassistant.token`           | Optional    | Home Assistant Long-Lived Access Token                       |
-| `smarthome.homeassistant.milage_sensorid` | Optional    | HA Sensor ID for mileage (e.g., `sensor.car_mileage`)        |
+| `smarthome.homeassistant.milageSensorId` | Optional    | HA Sensor ID for mileage (e.g., `sensor.car_mileage`)        |
 
 ## Mail Settings (Nested under `mail`)
 
@@ -73,7 +73,7 @@ smarthome:
   homeassistant:
     api: "http://homeassistant.local:8123" # Your HA URL
     token: "your-long-lived-access-token" # Your HA Access Token
-    milage_sensorid: "sensor.car_mileage" # The entity ID of your mileage sensor
+    milageSensorId: "sensor.car_mileage" # The entity ID of your mileage sensor
 
 # Email reporting settings
 mail:
