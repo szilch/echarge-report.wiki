@@ -1,4 +1,4 @@
-<img src="https://github.com/szilch/echarge-report/blob/main/logo.png" alt="Logo" width="128"/>
+<img src="https://github.com/szilch/echarge-report/blob/main/pkg/formatter/logo.png" alt="Logo" width="128"/>
 
 # Welcome to the echarge-report Wiki
 
