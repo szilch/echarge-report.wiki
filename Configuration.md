@@ -16,8 +16,8 @@ All configuration keys can also be set via environment variables. The mapping fo
 
 | Parameter / Key | Requirement | Description                                                     |
 | --------------- | ----------- | --------------------------------------------------------------- |
-| `chipIds`       | Optional    | Comma-separated list of RFID chips to filter (e.g., `1,MyChip`) |
 | `licenseplate`  | Optional    | License plate to show on the report                             |
+| `driver`        | Optional    | Name of the driver to show on the report                        |
 | `kwhprice`      | Optional    | Price per kWh (e.g., `0.38`)                                    |
 
 ## go-e Charger Settings (Nested under `wallbox.goe`)
@@ -28,6 +28,7 @@ All configuration keys can also be set via environment variables. The mapping fo
 | `wallbox.goe.cloud.token` | **Required (Cloud)** | Your Wallbox Cloud API Token |
 | `wallbox.goe.cloud.serial`| **Required (Cloud)** | Your wallbox serial number |
 | `wallbox.goe.local.apiUrl`| **Required (Local)** | The URL to your local Wallbox API (e.g., `http://192.168.1.50`) |
+| `wallbox.goe.chipIds`     | Optional             | Comma-separated list of RFID chips to filter (e.g., `1,MyChip`) |
 
 ## Home Assistant Settings (Nested under `smarthome.homeassistant`)
 
@@ -54,8 +55,8 @@ Below is a complete example of a `config.yml` file with all available options. Y
 ```yaml
 # General settings
 licenseplate: "W-XY-123" # Shown in the report
+driver: "Max Mustermann" # Name of the driver
 kwhprice: 0.35 # Price per kWh in EUR (e.g. 0.35)
-chipIds: "12345,MyRFID" # Optional: Comma-separated list of RFID tags to filter for
 
 # Wallbox configuration
 wallbox:
@@ -67,6 +68,7 @@ wallbox:
     # --- Option 2: Local API (requires local URL, ignores cloud if set) ---
     local:
       apiUrl: "http://192.168.1.50"
+    chipIds: "12345,MyRFID" # Optional: Comma-separated list of RFID tags to filter for
 
 # Smart Home / Mileage tracking
 smarthome:
