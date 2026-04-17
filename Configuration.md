@@ -48,6 +48,17 @@ All configuration keys can also be set via environment variables. The mapping fo
 | `mail.password` | Optional    | SMTP Password                |
 | `mail.from`     | Optional    | Sender Email                 |
 
+## PDF Attachments (Stromvertrag, etc.)
+
+Any `.pdf` files placed directly in the configuration directory (e.g., `~/.echarge-report/`) will be automatically discovered and can be attached to the report. This is particularly useful for attaching your electricity contract (*Stromvertrag*) or other relevant documentation to your charging reports.
+
+To actively attach these files, you must run the `report` command with the `--attach-pdfs` flag (which also requires the `--pdf` flag).
+
+**Example:**
+```bash
+echarge-report report --pdf --attach-pdfs
+```
+
 ## Example `config.yml`
 
 Below is a complete example of a `config.yml` file with all available options. You can use this as a template for your own configuration.

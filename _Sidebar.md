@@ -1,6 +1,7 @@
 ### [[User Documentation]]
 - [[Installation]]
 - [[Configuration]]
+- [[Usage]]
 - [[Using Docker]]
 
 ### [[Developer Documentation]]

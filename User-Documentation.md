@@ -6,4 +6,5 @@ Welcome to the User Documentation for `echarge-report`. This section covers ever
 
 - [[Installation]]
 - [[Configuration]]
+- [[Usage]]
 - [[Using Docker]]
